@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Prabhjot Sandhu  
+### Data Analyst | Web Developer | AI & Coding Educator  
 
-<!--
-**prabhjot-kaursandhu/prabhjot-kaursandhu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I bring over **10+ years of blended experience** in IT, education, and data analytics — including **5+ years teaching AI, coding & analytics**, and **5 years building real-world technical solutions**. I specialize in translating data into insights, developing clean dashboards, and building intelligent, scalable applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 What I Do  
+- 📊 **Data Analysis:** Python, Pandas, NumPy, EDA, Data Cleaning  
+- 🧠 **Machine Learning:** Regression, Classification, Scikit-Learn  
+- 🗄️ **Advanced SQL:** Joins, CTEs, Window Functions, Analytics queries  
+- 📈 **BI & Visualization:** Power BI, Tableau, Excel  
+- ☁️ **Cloud:** AWS (S3, Lambda, EC2 Basics)  
+- 🌐 **Web Development:** HTML, CSS, JavaScript, Python Flask  
+- 👩‍🏫 **Tech Educator:** AI, ML, Python, Web Dev, STEM learning  
+
+---
+
+## 🔧 **Tech Stack**
+**Languages:** Python, SQL, Java, JavaScript, C#, HTML, CSS  
+**Libraries:** Pandas, NumPy, Matplotlib, Scikit-Learn  
+**Tools:** Power BI, Tableau, Excel, Git, Jupyter  
+**Cloud:** AWS (S3, Lambda, EC2 Basics)  
+**Databases:** MySQL, MS SQL Server  
+**Other:** Agile/Scrum, GitHub Projects, API Integration  
+
+---
+
+
+## 📫 **Connect With Me**
+- **LinkedIn:** *https://www.linkedin.com/in/prabhjot-sandhu108/*  
+- **Email:** *prabhjot.sandhu@outlook.com*  
+
+---
+
+### ⭐ *If you like my work, consider giving a star to my repositories!*  
