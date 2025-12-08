@@ -34,3 +34,8 @@ I bring over **10+ years of blended experience** in IT, education, and data anal
 ---
 
 ### ⭐ *If you like my work, consider giving a star to my repositories!*  
+
+---
+
+![](https://komarev.com/ghpvc/?username=prabhjot-kaursandhu)
+
